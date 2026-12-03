@@ -1,34 +1,31 @@
 
-# B4 Engine Development Plan
+# B4 Engine
 
-## Phase 1 — Identity
-- B4 Engine branding
-- New editor interface
-- Custom icons and themes
+**B4 Engine** is an experimental game engine fork based on Godot Engine 4.8.
 
-## Phase 2 — Editor
-- 2D workspace
-- 3D workspace
-- Script workspace
+Our goal is to build a new development environment with a redesigned editor interface and powerful visual programming tools.
+
+## Planned Features
+
+- Completely redesigned editor UI
+- 2D Editor
+- 3D Editor
+- Script Editor
+- Visual Blocks Programming
+- Asset Manager
 - Inspector
-- Asset manager
+- Android, Windows and Linux support
 
-## Phase 3 — Visual Programming
-- Blocks workspace
-- Drag and drop blocks
-- Variables
-- Conditions
-- Loops
-- Functions
-- Connect blocks to Godot scripting
+## Project Status
 
-## Phase 4 — Platforms
-- Android
-- Windows
-- Linux
+B4 Engine is currently in development.
 
-## Phase 5 — Builds
-- Automated builds
-- Testing
-- Releases
-- 
+The features listed above are planned goals, not yet completed features.
+
+## Based On
+
+Godot Engine 4.8
+
+## Developer
+
+Yahia Gherari

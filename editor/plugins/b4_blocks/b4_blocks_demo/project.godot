@@ -1,0 +1,11 @@
+config_version=5
+
+[application]
+
+config/name="B4 Blocks Demo"
+config/features=PackedStringArray("4.8")
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/b4_blocks/plugin.cfg")
+
